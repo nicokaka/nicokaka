@@ -10,7 +10,7 @@
 I build the tools I wish existed — from IT asset management platforms to zero-knowledge vaults and threat detection engines.
 
 🎓 Computer Science — Universidade Federal Rural de Pernambuco (UFRPE) (Distance Learning)  
-📍 Recife, Brazil (Relocating to Auckland, New Zealand)
+📍 Recife, Brazil 
 
 ---
 
