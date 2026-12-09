@@ -1,161 +1,163 @@
-<p align="right">
-  <a href="#-sobre-mim">🇧🇷 Português</a>
-</p>
+<div align="right">
+  <a href="#versão-em-português-pt-br">Português (PT-BR)</a>
+</div>
 
-# Hey, I'm Nicolas 👋
+# Nícolas Oliveira
 
-**IT & Security Professional** — I build secure software to solve real-world problems.
+**IT & Security Engineer — Enterprise Infrastructure, AppSec & Agentic IT Operations**
 
-5 years managing enterprise infrastructure (300+ endpoints, MDM, EDR, ZTNA) at a pharmaceutical company.  
-I build the tools I wish existed — from IT asset management platforms to zero-knowledge vaults and threat detection engines.
+5+ years managing enterprise infrastructure across 300+ endpoints — MDM/EMM governance, EDR, ZTNA, Active Directory, and Linux/Proxmox virtualization. Outside daily operations, I design and ship secure-by-design applications, AppSec tooling, and API-driven automation that replace fragile manual workflows.
 
-🎓 Computer Science — Universidade Federal Rural de Pernambuco (UFRPE) (Distance Learning)  
-📍 Recife, Brazil 
+Computing student at Universidade Federal Rural de Pernambuco (UFRPE) · Recife, Brazil
 
 ---
 
-### 🎯 Currently Pursuing
+## Selected Engineering Work
 
-<table>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/CompTIA-Security%2B%20(SY0--701)-c8202f?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Security+"/></td>
-    <td align="center"><img src="https://img.shields.io/badge/Fortinet-FCA%20%2F%20FCF-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet FCA/FCF"/></td>
-    <td align="center"><img src="https://img.shields.io/badge/Microsoft-SC--200-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft SC-200"/></td>
-  </tr>
-</table>
+### Security & AppSec Engineering
 
----
+| Project | Problem & Architecture | Core Stack |
+| :--- | :--- | :--- |
+| **[AssetDock](https://github.com/nicokaka/assetdock)**<br/><sub>[API](https://github.com/nicokaka/assetdock-api) · [Web](https://github.com/nicokaka/assetdock-web) · [Live App](https://assetdock-web.vercel.app)</sub> | Multi-tenant IT Asset Management (ITAM) platform built around shared-schema tenant isolation, 5-role RBAC, server-side cookie sessions with `X-CSRF-Token` + M2M JWT, immutable audit trails, RFC 9457 error handling, and Testcontainers / Playwright testing. | `Java 21` `Spring Boot 3.5` `React 19` `TypeScript` `PostgreSQL 17` `Flyway` |
+| **[Navodka](https://github.com/nicokaka/navodka-showcase)** | Cross-platform AppSec, Purple Team & Mini-ASPM hub. Unifies OWASP ASVS HTTP/TLS posture checks, anti-ReDoS secret scanning with mandatory pre-storage redaction, lockfile SCA (`OSV.dev` + `EPSS` + `CISA KEV`), universal SARIF 2.1.0 ingestion, scoped retesting, and sanitized PDF/HTML reporting. | `Python 3.11+` `SQLite WAL` `OWASP ASVS` `SARIF 2.1.0` `Docker` |
+| **[Seifi](https://github.com/nicokaka/seifi)** | Zero-knowledge personal vault (*Active Development — Desktop Alpha `v0.1.0` / Mobile Beta*). Client-side `AES-256-GCM` encryption with `Master Key -> KEK -> DEK` key wrapping, `BIP-39` 12-word recovery, hardware-backed biometric unlock, and encrypted cloud sync. | `Tauri` `Rust` `TypeScript` `React Native` `SQLite` |
+| **[Homelab Threat Detection](https://github.com/nicokaka/homelab-threat-detection)** | Hands-on detection engineering lab simulating real-world attack scenarios and automated host-level response mapped to `MITRE ATT&CK`. | `Python` `iptables` `Linux` `VirtualBox` |
 
-### 🔭 Featured Projects
+### Production Platforms & SaaS
 
-> I don't build demo apps. Every project here solves a real operational problem — for my employer, my family, or my own security lab.
+| Project | Problem & Architecture | Core Stack |
+| :--- | :--- | :--- |
+| **[Açucena Fleet / SmartPipa](https://github.com/nicokaka/gestao-acucena)** | Multi-tenant offline-first fleet and logistics SaaS in active production. Combines a React 19 admin/B2B portal, native Flutter Android app (`Drift` SQLite + OTA), iPhone/Web PWA (`IndexedDB` + 200m geofence), 54 Firebase Cloud Functions Gen 2, granular RBAC, fiscal engines, and `mTLS` banking integrations. | `React 19` `Flutter` `TypeScript` `Firebase Gen 2` `Firestore Rules` `mTLS` |
+| **[MarketHunter](https://github.com/nicokaka/market-hunter-showcase)** | B2B trade intelligence platform turning public Brazilian import data into unit-cost analytics. Features browser-side streaming CSV ingestion, atomic staging-to-production swap, weighted `CIF/KG` invariant validation (33 automated tests), and PostgreSQL Row-Level Security (`RLS`). | `Next.js 16` `TypeScript` `Supabase` `PostgreSQL RLS` `Recharts` |
 
-| Project | What It Solves | Built With |
-|:--------|:---------------|:-----------|
-| 🔒 **[Seifi](https://github.com/nicokaka/seifi)** | Zero-knowledge personal vault. AES-256-GCM encryption, offline-first, local biometrics. Data never leaves the device unencrypted. | `Tauri` `Rust` `TypeScript` `React Native` |
-| 🛡️ **[AssetDock](https://github.com/nicokaka/assetdock)** | Secure-by-design, multi-tenant IT Asset Management — RBAC, audit trail, session-based auth with CSRF protection | `Spring Boot` `React` `PostgreSQL` `Docker` |
-| 🎯 **[Market Hunter](https://github.com/nicokaka/market-hunter-showcase)** | B2B competitive intelligence platform for Brazilian imports. Drop-and-replace Python ETL pipeline + Supabase RLS security. | `Next.js 15` `Supabase` `Python` `Vercel` |
-| 📡 **[Vigia Fiscal](https://github.com/nicokaka/vigia-fiscal)** | Autonomous regulatory monitor. Automates web scraping and uses Google Gemini AI to classify tax documents by risk level. | `Python` `Gemini AI` `Playwright` `Flask` |
-| 🔍 **[Homelab Threat Detection](https://github.com/nicokaka/homelab-threat-detection)** | Detection engineering lab — custom brute-force detection engine with real-time auto-blocking, mapped to MITRE ATT&CK | `Python` `iptables` `VirtualBox` |
-| 🚛 **[Açucena Fleet Manager](https://github.com/nicokaka/gestao-acucena)** | Offline-first fleet management for rural logistics — RBAC, audit trail, custom sync engine | `Flutter` `Firebase` `Dart` `Drift` |
-| ⚡ **[Damarys FiscalLink](https://github.com/nicokaka/damarysSoftw)** | Offline-first browser utility parsing financial spreadsheets locally, cutting manual tax data entry by 80% | `Vanilla JS` `SheetJS` |
+### Enterprise Automation & Fiscal Engineering
 
----
+| Project | Problem & Architecture | Core Stack |
+| :--- | :--- | :--- |
+| **[Vigia Fiscal](https://github.com/nicokaka/vigia-fiscal-showcase)** | Autonomous regulatory monitoring engine polling multi-state SEFAZ portals, SOAP WebServices, and official gazettes with Google Gemini AI severity classification (`Critical` / `Attention` / `Info`), exponential-backoff resilience, and Teams/SMTP deadline alerts. | `Python` `Flask` `Playwright` `Gemini AI` `SQLite` `Docker` |
+| **[Smart Service Desk Automator](https://github.com/nicokaka/smart-service-desk-automator)** | Native Windows desktop agent automating batch IT ticket workflows with a dual-path engine: direct REST API execution with automatic Playwright browser fallback plus AI-assisted classification. | `Electron` `Node.js` `Playwright` `Gemini AI` |
+| **[Damarys FiscalLink](https://github.com/nicokaka/damarys-fiscallink)** | Zero-server, in-browser utility parsing multi-megabyte financial Excel workbooks locally via `SheetJS` to generate validated SPED (`E316`) / GNRE imports, cutting manual tax entry by ~80%. | `JavaScript` `SheetJS` `SPA` |
+| **[HebronAutoXML](https://github.com/nicokaka/hebron-autoxml)** | Desktop utility automating Brazilian `NF-e` / `CT-e` XML retrieval directly from SEFAZ national endpoints via `A1` digital certificates with duplicate filtering and status reporting. | `Python` `SEFAZ SOAP` `A1 Certificate` |
 
-### 🛠️ Tech Stack
-
-**Security & Detection**
-
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-ED1C24?style=flat-square&logo=data:image/svg+xml;base64,&logoColor=white)
-![Threat Hunting](https://img.shields.io/badge/Threat-Hunting-4B0082?style=flat-square)
-![Incident Response](https://img.shields.io/badge/Incident-Response-DC143C?style=flat-square)
-![SIEM](https://img.shields.io/badge/SIEM-2E4057?style=flat-square)
-![Detection Engineering](https://img.shields.io/badge/Detection-Engineering-8B0000?style=flat-square)
-
-**Backend & APIs**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-**Frontend & Mobile**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
-
-**AI & Automation**
-
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlebard&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-
-**Infrastructure & DevOps**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Practices**
-
-![Secure by Design](https://img.shields.io/badge/Secure_by_Design-1a1a2e?style=flat-square)
-![RBAC](https://img.shields.io/badge/RBAC-16213e?style=flat-square)
-![Zero Knowledge](https://img.shields.io/badge/Zero_Knowledge-0f3460?style=flat-square)
+Additional internal enterprise systems in production (source private):
+- **EFD-REINF Hub Fiscal:** Multi-company fiscal reconciliation platform (`FastAPI` + `React 18` + `SQLite` + `Docker`) performing deterministic coordinate-based PDF extraction, `R-4020`/`R-2010` tax cross-auditing, and automated spreadsheet generation validated against real monthly closings.
+- **Batch Tax Return Validator:** Automated sales-vs-return fiscal audit engine (`TypeScript` strict + `Oracle` staging integration, `88/88` automated tests) eliminating manual ERP invoice entry.
 
 ---
 
-### 📊 GitHub Stats
+## Agentic IT Operations & API Automation
+
+Beyond standalone applications, I build operational SDKs, CLIs, and AI-agent skill packs to manage corporate infrastructure programmatically via REST and OAuth 2.0 APIs:
+
+- **MDM / EMM Lifecycle & Migration:** Automated device inventory lookups, policy diagnostics, compliance auditing, and cross-platform migration workflows across enterprise Android/mobile fleets.
+- **Identity & Mail Governance (OAuth 2.0):** Programmatic user lifecycle administration, MFA/TOTP resets, group management, and forwarding controls for corporate mail tenants.
+- **Telecom & Asset Reconciliation:** Automated PDF invoice parsing cross-referenced against carrier inventory spreadsheets to audit active lines, detect unused assets, and maintain historical ownership logs.
+
+---
+
+## Technical Stack
+
+| Domain | Technologies & Practices |
+| :--- | :--- |
+| **Security & AppSec** | `OWASP ASVS` `RBAC` `Session + CSRF` `JWT` `Zero-Knowledge (AES-256-GCM / BIP-39)` `SARIF 2.1.0` `MITRE ATT&CK` `EDR` `ZTNA` `MDM/EMM` |
+| **Backend & Data** | `Java 21` `Spring Boot 3.5` `Python` `FastAPI` `Flask` `Node.js` `Rust` `PostgreSQL 17` `Oracle / PL-SQL` `SQLite (WAL)` `Supabase RLS` `Flyway` |
+| **Frontend & Mobile** | `React 19` `Next.js 16` `TypeScript` `Vite` `Tailwind CSS` `Flutter / Dart` `React Native` `Tauri` `Electron` `PWA (IndexedDB)` |
+| **Infrastructure & Ops** | `Linux (Debian/Ubuntu)` `Proxmox VE` `VMware` `Docker` `Windows Server (Active Directory)` `GitHub Actions` `Nginx` `mTLS` |
+| **Automation & AI** | `Playwright` `REST / OAuth 2.0 SDKs` `AI Agent Workflows & Skills` `Google Gemini AI` `PowerShell` `Bash` |
+
+---
+
+## Foundations & Education
+
+- **B.Ed. / Degree in Computing (`Licenciatura em Computação`)** — Universidade Federal Rural de Pernambuco (UFRPE), Distance Learning *(In Progress)*
+- **Completed Technical Training:**
+  - *Google Cybersecurity Professional Certificate* — Foundations of Cybersecurity
+  - *Cisco Networking Academy* — Networking Basics & Introduction to Cybersecurity
+
+---
+
+## Activity
 
 <p align="center">
-  <a href="https://github.com/nicokaka">
-    <img src="https://streak-stats.demolab.com/?user=nicokaka&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" height="180"/>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nicokaka/nicokaka/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nicokaka/nicokaka/output/github-snake.svg" />
+    <img alt="Contribution Activity Grid" src="https://raw.githubusercontent.com/nicokaka/nicokaka/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nicokaka&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nicokaka&theme=default" />
+    <img alt="GitHub Activity Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nicokaka&theme=github_dark" width="660" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=nicokaka&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=nicokaka&theme=default&hide_border=true&date_format=j%20M%5B%20Y%5D" />
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=nicokaka&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D" height="175" />
+  </picture>
 </p>
 
 ---
 
-### 👤 About Me
+## Contact
 
-I'm an IT Analyst studying Computer Science at UFRPE with 5 years of hands-on IT experience at **Hebron Pharmaceuticals**, where I manage infrastructure across 300+ endpoints — MDM policies, EDR deployment, ZTNA configurations, and everything in between.
-
-I build software not as an academic exercise, but to solve real operational problems: a fleet management app for a family logistics business (`Açucena Fleet`), an AI-powered regulatory tool (`Vigia Fiscal`) that eliminated hours of manual checking at work, and a zero-knowledge password vault (`Seifi`) utilizing AES-256-GCM encryption. My experience managing corporate infrastructure naturally led to designing **AssetDock**, a universal, multi-tenant ITAM platform built with security-first principles and RBAC.
-
-My approach to security is practical: every application I build incorporates security controls from the architecture stage — RBAC, audit trails, session management, input validation — because secure-by-design is not a feature, it's a discipline.
-
-My goal is to bridge the gap between IT operations and security engineering — building systems that are secure by design, not by afterthought.
+- **GitHub:** [github.com/nicokaka](https://github.com/nicokaka)
+- **Email:** [nicolas.araujo.it@gmail.com](mailto:nicolas.araujo.it@gmail.com)
 
 ---
 
-### 📫 Let's Connect
+<details id="versão-em-português-pt-br">
+<summary><strong>Versão em Português (PT-BR)</strong></summary>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nicokaka)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nicolas.araujo.it@gmail.com)
+### Sobre Mim
 
----
+**Engenheiro de TI & Segurança — Infraestrutura Corporativa, AppSec & Operações Agênticas de TI**
 
-<details>
-<summary><h2>🇧🇷 Sobre Mim</h2></summary>
+Mais de 5 anos administrando infraestrutura corporativa com mais de 300 endpoints — governança de **MDM/EMM**, **EDR**, **ZTNA**, **Active Directory** e virtualização **Linux / Proxmox**. Em paralelo à operação diária, projeto e entrego sistemas *secure-by-design*, ferramentas de **AppSec** e automações orientadas a APIs para eliminar gargalos manuais.
 
-### Olá, sou o Nicolas 👋
-
-**Profissional de TI & Segurança** — construo software seguro para resolver problemas reais.
-
-Atuando há 5 anos no setor de TI da **Hebron Farmacêutica**, onde administro a infraestrutura de mais de 300 endpoints — políticas de MDM, EDR, ZTNA e tudo mais que envolve gestão de ativos e segurança corporativa.
-
-Sou estudante de **Ciência da Computação na UFRPE** (EAD) e estou me especializando em **Cybersecurity**, com foco nas certificações CompTIA Security+, Fortinet FCA/FCF e Microsoft SC-200.
+Estudante de **Computação na UFRPE** (EAD) · Recife, PE
 
 ---
 
-### 🔭 Projetos em Destaque
+### Principais Projetos
 
-> Eu não construo projetos de demonstração. Tudo aqui resolve um problema real — para minha empresa, minha família, ou meu próprio laboratório.
+#### Segurança & AppSec
+- **[AssetDock](https://github.com/nicokaka/assetdock)** ([API](https://github.com/nicokaka/assetdock-api) · [Web](https://github.com/nicokaka/assetdock-web) · [App Online](https://assetdock-web.vercel.app)) — Plataforma multi-tenant de gestão de ativos de TI (ITAM) em `Java 21 / Spring Boot 3.5` + `React 19 / TypeScript` + `PostgreSQL 17`, com isolamento por organização, RBAC de 5 níveis, sessões em cookie `HttpOnly` + proteção CSRF, auditoria imutável e testes com Testcontainers e Playwright.
+- **[Navodka](https://github.com/nicokaka/navodka-showcase)** — Hub multiplataforma de AppSec, Purple Team e Mini-ASPM em `Python` + `SQLite WAL`: postura HTTP/TLS (`OWASP ASVS`), detecção de segredos anti-ReDoS com mascaramento obrigatório pré-banco, SCA lockfile-first (`OSV.dev` + `EPSS` + `CISA KEV`), ingestor universal `SARIF 2.1.0`, reteste escopado e relatórios sanitizados em PDF/HTML.
+- **[Seifi](https://github.com/nicokaka/seifi)** — Cofre pessoal *zero-knowledge* (*Desenvolvimento Ativo — Desktop Alpha `v0.1.0` / Mobile Beta*) com `Tauri`, `Rust` e `React Native`, criptografia `AES-256-GCM`, hierarquia `Master Key -> KEK -> DEK`, frase `BIP-39` e biometria no Keystore/Keyring.
+- **[Homelab Threat Detection](https://github.com/nicokaka/homelab-threat-detection)** — Laboratório prático de engenharia de detecção e resposta automatizada mapeada ao framework `MITRE ATT&CK`.
 
-| Projeto | O que resolve | Stack |
-|:--------|:-------------|:------|
-| 🔒 **[Seifi](https://github.com/nicokaka/seifi)** | Cofre de senhas Zero-Knowledge. Criptografia AES-256-GCM, offline-first, biometria local. Os dados nunca saem do dispositivo sem criptografia. | `Tauri` `Rust` `TypeScript` `React Native` |
-| 🛡️ **[AssetDock](https://github.com/nicokaka/assetdock)** | Plataforma de gestão de ativos de TI multi-tenant — RBAC, trilha de auditoria, autenticação por sessão com proteção CSRF | `Spring Boot` `React` `PostgreSQL` `Docker` |
-| 🎯 **[Market Hunter](https://github.com/nicokaka/market-hunter-showcase)** | Plataforma de inteligência competitiva B2B para importações brasileiras. Pipeline ETL Python (drop-and-replace) com segurança Supabase RLS. | `Next.js 15` `Supabase` `Python` `Vercel` |
-| 📡 **[Vigia Fiscal](https://github.com/nicokaka/vigia-fiscal)** | Monitor regulatório autônomo. Automatiza webscraping e utiliza a IA do Google Gemini para classificar documentos fiscais por nível de risco. | `Python` `Gemini AI` `Playwright` `Flask` |
-| 🔍 **[Homelab Threat Detection](https://github.com/nicokaka/homelab-threat-detection)** | Laboratório de engenharia de detecção — motor de detecção de brute-force com bloqueio automático em tempo real, mapeado ao MITRE ATT&CK | `Python` `iptables` `VirtualBox` |
-| 🚛 **[Açucena Fleet Manager](https://github.com/nicokaka/gestao-acucena)** | App de gestão de frota offline-first para logística rural — RBAC, trilha de auditoria, sync engine customizado | `Flutter` `Firebase` `Dart` `Drift` |
-| ⚡ **[Damarys FiscalLink](https://github.com/nicokaka/damarysSoftw)** | Utilitário offline-first em browser para parsing de planilhas financeiras locais, reduzindo a digitação manual em 80% | `Vanilla JS` `SheetJS` |
+#### Plataformas & SaaS em Produção
+- **[Açucena Fleet / SmartPipa](https://github.com/nicokaka/gestao-acucena)** — SaaS multi-tenant *offline-first* de logística e gestão de frota em produção: painel web `React 19 + TypeScript`, app Android nativo (`Flutter` + `Drift` SQLite), PWA para iPhone (`IndexedDB` + geofence), `54` Firebase Cloud Functions Gen 2, matriz granular de permissões, motor fiscal e integração bancária via `mTLS`.
+- **[MarketHunter](https://github.com/nicokaka/market-hunter-showcase)** — Plataforma B2B de inteligência de importação brasileira (`Next.js 16`, `TypeScript`, `Supabase PostgreSQL RLS`), com streaming ETL no navegador, swap atômico sem downtime e cálculo de custo ponderado `CIF/KG` validado por 33 testes automatizados.
+
+#### Automação Corporativa & Engenharia Fiscal
+- **[Vigia Fiscal](https://github.com/nicokaka/vigia-fiscal-showcase)** — Monitor regulatório autônomo (`Python`, `Flask`, `Playwright`, `Google Gemini AI`, `Docker`) para portais SEFAZ, WebServices SOAP e diários oficiais com triagem em 3 níveis de criticidade e alertas proativos.
+- **[Smart Service Desk Automator](https://github.com/nicokaka/smart-service-desk-automator)** — Agente desktop (`Electron`, `Node.js`, `Playwright`, `Gemini AI`) com arquitetura dual-path (API REST + fallback em navegador) para operações em Service Desk.
+- **[Damarys FiscalLink](https://github.com/nicokaka/damarys-fiscallink)** — Utilitário 100% offline no navegador (`JavaScript` + `SheetJS`) para conciliação e geração de importações SPED (`E316`) / GNRE, reduzindo ~80% da digitação manual.
+- **[HebronAutoXML](https://github.com/nicokaka/hebron-autoxml)** — Aplicação desktop em `Python` para download automatizado de XMLs `NF-e` / `CT-e` na SEFAZ com certificado digital `A1`.
+- **Sistemas Corporativos Internos (código privado):** *EFD-REINF Hub Fiscal* (`FastAPI` + `React 18` + `Docker` para conciliação determinística `R-4020`/`R-2010`) e *Validador Fiscal de Devoluções* (`TypeScript` strict + integração Oracle staging, `88/88` testes).
 
 ---
 
-### 👤 Minha Trajetória
+### Operações Agênticas de TI & Automação via APIs
 
-Sou estudante de Ciência da Computação na **UFRPE** e atuo há 5 anos como Analista de TI na **Hebron Farmacêutica**, onde gerencio a infraestrutura de mais de 300 endpoints — desde políticas de MDM e deploy de EDR até configurações de ZTNA.
+Desenvolvo SDKs, CLIs e *Agent Skills* para operar infraestrutura corporativa via APIs REST e OAuth 2.0:
 
-Construo software não como exercício acadêmico, mas para resolver problemas operacionais reais: um app de gestão de frota para a empresa de logística da família (`Açucena Fleet`), uma ferramenta IA que eliminou horas de checagem manual regulatória no trabalho (`Vigia Fiscal`), e um cofre de senhas de conhecimento zero (`Seifi`) que utiliza criptografia AES-256-GCM. Minha vivência gerindo a infraestrutura corporativa levou naturalmente ao design do **AssetDock**, uma plataforma universal e multi-tenant de gestão de ativos construída com segurança desde o primeiro commit e RBAC.
+- **MDM / EMM:** consulta de inventário, diagnóstico de conformidade e automação de migração entre plataformas de gerenciamento móvel.
+- **Identidade & E-mail Corporativo (OAuth 2.0):** provisionamento de contas, redefinição de MFA/TOTP, gestão de grupos e regras de encaminhamento.
+- **Auditoria de Ativos & Telecom:** cruzamento automatizado entre faturas PDF e planilhas de inventário com histórico permanente de titulares.
 
-Minha abordagem de segurança é prática: toda aplicação que construo incorpora controles de segurança desde a fase de arquitetura — RBAC, trilhas de auditoria, gerenciamento de sessão, validação de entrada — porque segurança por design não é uma feature, é uma disciplina.
+---
 
-Meu objetivo é ser a ponte entre operações de TI e engenharia de segurança — construindo sistemas que são seguros por design, não por remendo.
+### Formação
+
+- **Licenciatura em Computação** — Universidade Federal Rural de Pernambuco (UFRPE), EAD *(Em andamento)*
+- **Formações Concluídas:** *Google Cybersecurity (Foundations of Cybersecurity)* · *Cisco Networking Academy (Networking Basics & Introduction to Cybersecurity)*
 
 </details>
-
-
