@@ -1,5 +1,5 @@
 <div align="right">
-  <a href="#versão-em-português-pt-br">Português (PT-BR)</a>
+  <strong>English</strong> · <a href="README.pt-BR.md">Português (PT-BR)</a>
 </div>
 
 # Nícolas Oliveira
@@ -108,56 +108,3 @@ Beyond standalone applications, I build operational SDKs, CLIs, and AI-agent ski
 
 - **GitHub:** [github.com/nicokaka](https://github.com/nicokaka)
 - **Email:** [nicolas.araujo.it@gmail.com](mailto:nicolas.araujo.it@gmail.com)
-
----
-
-<details id="versão-em-português-pt-br">
-<summary><strong>Versão em Português (PT-BR)</strong></summary>
-
-### Sobre Mim
-
-**Engenheiro de TI & Segurança — Infraestrutura Corporativa, AppSec & Operações Agênticas de TI**
-
-Mais de 5 anos administrando infraestrutura corporativa com mais de 300 endpoints — governança de **MDM/EMM**, **EDR**, **ZTNA**, **Active Directory** e virtualização **Linux / Proxmox**. Em paralelo à operação diária, projeto e entrego sistemas *secure-by-design*, ferramentas de **AppSec** e automações orientadas a APIs para eliminar gargalos manuais.
-
-Estudante de **Computação na UFRPE** (EAD) · Recife, PE
-
----
-
-### Principais Projetos
-
-#### Segurança & AppSec
-- **[AssetDock](https://github.com/nicokaka/assetdock)** ([API](https://github.com/nicokaka/assetdock-api) · [Web](https://github.com/nicokaka/assetdock-web) · [App Online](https://assetdock-web.vercel.app)) — Plataforma multi-tenant de gestão de ativos de TI (ITAM) em `Java 21 / Spring Boot 3.5` + `React 19 / TypeScript` + `PostgreSQL 17`, com isolamento por organização, RBAC de 5 níveis, sessões em cookie `HttpOnly` + proteção CSRF, auditoria imutável e testes com Testcontainers e Playwright.
-- **[Navodka](https://github.com/nicokaka/navodka-showcase)** — Hub multiplataforma de AppSec, Purple Team e Mini-ASPM em `Python` + `SQLite WAL`: postura HTTP/TLS (`OWASP ASVS`), detecção de segredos anti-ReDoS com mascaramento obrigatório pré-banco, SCA lockfile-first (`OSV.dev` + `EPSS` + `CISA KEV`), ingestor universal `SARIF 2.1.0`, reteste escopado e relatórios sanitizados em PDF/HTML.
-- **[Seifi](https://github.com/nicokaka/seifi)** — Cofre pessoal *zero-knowledge* (*Desenvolvimento Ativo — Desktop Alpha `v0.1.0` / Mobile Beta*) com `Tauri`, `Rust` e `React Native`, criptografia `AES-256-GCM`, hierarquia `Master Key -> KEK -> DEK`, frase `BIP-39` e biometria no Keystore/Keyring.
-- **[Homelab Threat Detection](https://github.com/nicokaka/homelab-threat-detection)** — Laboratório prático de engenharia de detecção e resposta automatizada mapeada ao framework `MITRE ATT&CK`.
-
-#### Plataformas & SaaS em Produção
-- **[Açucena Fleet / SmartPipa](https://github.com/nicokaka/gestao-acucena)** — SaaS multi-tenant *offline-first* de logística e gestão de frota em produção: painel web `React 19 + TypeScript`, app Android nativo (`Flutter` + `Drift` SQLite), PWA para iPhone (`IndexedDB` + geofence), `54` Firebase Cloud Functions Gen 2, matriz granular de permissões, motor fiscal e integração bancária via `mTLS`.
-- **[MarketHunter](https://github.com/nicokaka/market-hunter-showcase)** — Plataforma B2B de inteligência de importação brasileira (`Next.js 16`, `TypeScript`, `Supabase PostgreSQL RLS`), com streaming ETL no navegador, swap atômico sem downtime e cálculo de custo ponderado `CIF/KG` validado por 33 testes automatizados.
-
-#### Automação Corporativa & Engenharia Fiscal
-- **[Vigia Fiscal](https://github.com/nicokaka/vigia-fiscal-showcase)** — Monitor regulatório autônomo (`Python`, `Flask`, `Playwright`, `Google Gemini AI`, `Docker`) para portais SEFAZ, WebServices SOAP e diários oficiais com triagem em 3 níveis de criticidade e alertas proativos.
-- **[Smart Service Desk Automator](https://github.com/nicokaka/smart-service-desk-automator)** — Agente desktop (`Electron`, `Node.js`, `Playwright`, `Gemini AI`) com arquitetura dual-path (API REST + fallback em navegador) para operações em Service Desk.
-- **[Damarys FiscalLink](https://github.com/nicokaka/damarys-fiscallink)** — Utilitário 100% offline no navegador (`JavaScript` + `SheetJS`) para conciliação e geração de importações SPED (`E316`) / GNRE, reduzindo ~80% da digitação manual.
-- **[HebronAutoXML](https://github.com/nicokaka/hebron-autoxml)** — Aplicação desktop em `Python` para download automatizado de XMLs `NF-e` / `CT-e` na SEFAZ com certificado digital `A1`.
-- **Sistemas Corporativos Internos (código privado):** *EFD-REINF Hub Fiscal* (`FastAPI` + `React 18` + `Docker` para conciliação determinística `R-4020`/`R-2010`) e *Validador Fiscal de Devoluções* (`TypeScript` strict + integração Oracle staging, `88/88` testes).
-
----
-
-### Operações Agênticas de TI & Automação via APIs
-
-Desenvolvo SDKs, CLIs e *Agent Skills* para operar infraestrutura corporativa via APIs REST e OAuth 2.0:
-
-- **MDM / EMM:** consulta de inventário, diagnóstico de conformidade e automação de migração entre plataformas de gerenciamento móvel.
-- **Identidade & E-mail Corporativo (OAuth 2.0):** provisionamento de contas, redefinição de MFA/TOTP, gestão de grupos e regras de encaminhamento.
-- **Auditoria de Ativos & Telecom:** cruzamento automatizado entre faturas PDF e planilhas de inventário com histórico permanente de titulares.
-
----
-
-### Formação
-
-- **Licenciatura em Computação** — Universidade Federal Rural de Pernambuco (UFRPE), EAD *(Em andamento)*
-- **Formações Concluídas:** *Google Cybersecurity (Foundations of Cybersecurity)* · *Cisco Networking Academy (Networking Basics & Introduction to Cybersecurity)*
-
-</details>
